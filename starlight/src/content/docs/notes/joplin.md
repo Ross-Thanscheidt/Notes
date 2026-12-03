@@ -47,23 +47,23 @@ This is how you can change the color to the purple (`#744da9`) matching the Drac
 Example                              | Description
 :---                                 | :---
 `cat`                                | Searches for exact word<br />(not substring like `cataclysmic` or `prevaricate`)
-`dog cat`                            | Returns notes containing both `dog` and `cat` in any order
+`swim*`                              | Returns notes with `swim`, `swimming`, `swimsuit`<br />(wildcard can only be at the end)
+`cat dog`                            | Search for both `cat` and `dog` in any order
 `any:1 cat dog`                      | Returns notes having the word `cat` or `dog`
 `"shopping list"`                    | Searches for phrase (does not match "shopping with list")
-`swim*`                              | Returns notes with `swim`, `swimming`, `swimsuit`<br />(wildcard can only be at the end)
 `-spam`                              | Returns notes that do not contain the word `spam`
-`office -trash`                      | Returns notes with the word `office` but not the word `trash`
+`office -trash`                      | Returns notes with `office` but not `trash`
 `/"- [ ]"`                           | Returns notes that contain unchecked boxes<br />(uses basic search so symbols are not ignored)
 `title:"hello world"`                | Title contains `hello` and `world` in any order
 `title:hello -body:world`            | Title contains `hello` and body does not contain `world`
 `tag:office`                         | Searches for notes having the `office` tag
-`tag:office tag:important`           | Searches for notes having both the `office` and `important` tags
-`tag:office -tag:spam`               | Searches for notes having the `office` tag but not the `spam` tag
-`any:1 tag:office tag:spam`          | Searches for notes having the `office` tag or the `spam` tag
+`tag:office tag:important`           | Searches for notes with both `office` and `important` tags
+`tag:office -tag:spam`               | Searches for notes with `office` tag but not `spam` tag
+`any:1 tag:office tag:spam`          | Searches for notes with `office` tag or `spam` tag
 `tag:be*ful`                         | Searches with wildcards
-`tag:*`                              | Returns all notes with tags
+`tag:*`                              | Returns all notes that have tags
 `-tag:*`                             | Returns all notes that do not have tags
-`notebook:books`                     | Limits the search scope within `books` and all its subnotebooks
+`notebook:books`                     | Limits the scope within `books` and all its subnotebooks
 `notebook:wheel*time`                | Does a wildcard search
 `created:20261203`                   | Returns notes created on or after December 3, 2026
 `updated:20261203`                   | Returns notes updated before December 3, 2026
