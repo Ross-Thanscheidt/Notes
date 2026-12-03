@@ -44,32 +44,32 @@ This is how you can change the color to the purple (`#744da9`) matching the Drac
 
 ## Searching
 
-Example                              | Description
-:---                                 | :---
-`cat`                                | Searches for exact word<br />(not substring like `cataclysmic` or `prevaricate`)
-`swim*`                              | Returns notes with `swim`, `swimming`, `swimsuit`<br />(wildcard can only be at the end)
-`cat dog`                            | Search for both `cat` and `dog` in any order
-`any:1 cat dog`                      | Returns notes having the word `cat` or `dog`
-`"shopping list"`                    | Searches for phrase (does not match "shopping with list")
-`-spam`                              | Returns notes that do not contain the word `spam`
-`office -trash`                      | Returns notes with `office` but not `trash`
-`/"- [ ]"`                           | Returns notes that contain unchecked boxes<br />(uses basic search so symbols are not ignored)
-`title:"hello world"`                | Title contains `hello` and `world` in any order
-`title:hello -body:world`            | Title contains `hello` and body does not contain `world`
-`tag:office`                         | Searches for notes having the `office` tag
-`tag:office tag:important`           | Searches for notes with both `office` and `important` tags
-`tag:office -tag:spam`               | Searches for notes with `office` tag but not `spam` tag
-`any:1 tag:office tag:spam`          | Searches for notes with `office` tag or `spam` tag
-`tag:be*ful`                         | Searches with wildcards
-`tag:*`                              | Returns all notes that have tags
-`-tag:*`                             | Returns all notes that do not have tags
-`notebook:books`                     | Limits the scope within `books` and all its subnotebooks
-`notebook:wheel*time`                | Does a wildcard search
-`created:20261203`                   | Returns notes created on or after December 3, 2026
-`updated:20261203`                   | Returns notes updated before December 3, 2026
-`created:20261203<br /> -created:20270101` | Returns notes created between December 3, 2026<br />and before January 1, 2027
-`type:note`                          | Returns all notes
-`type:todo`                          | Returns all todos
+Example                     | Description
+:---                        | :---
+`cat`                       | Returns notes with the exact word<br />(not substring like `cataclysmic` or `prevaricate`)
+`swim*`                     | Returns notes with `swim`, `swimming`, `swimsuit`, etc<br />(wildcard can only be at the end)
+`cat dog`                   | Returns notes having both `cat` and `dog` in any order
+`any:1 cat dog`             | Returns notes having either `cat` or `dog`
+`"shopping list"`           | Searches for the exact phrase<br />(does not match "going shopping with my list")
+`-spam`                     | Returns notes that do not contain the word `spam`
+`office -trash`             | Returns notes that have `office` but not `trash`
+`/"- [ ]"`                  | Returns notes that contain unchecked boxes<br />(uses **basic search** so symbols are not ignored)
+`title:"hello world"`       | Title contains `hello` and `world` in any order
+`title:hello -body:world`   | Title contains `hello` and body does not contain `world`
+`tag:office`                | Searches for notes having the `office` tag
+`tag:office tag:important`  | Searches for notes having both tags
+`tag:office -tag:spam`      | Searches for notes with `office` tag but not `spam` tag
+`any:1 tag:office tag:spam` | Searches for notes with either tag
+`tag:be*ful`                | Selects notes having tags selected using wildcards
+`tag:*`                     | Returns all notes that have tags
+`-tag:*`                    | Returns all notes that do not have tags
+`notebook:books`            | Limits the scope within `books` and all its subnotebooks
+`notebook:wheel*time`       | Does a wildcard search
+`created:20261203`          | Returns notes created on or after December 3, 2026
+`updated:20261203`          | Returns notes updated before December 3, 2026
+`created:20261203`<br />` -created:20270101` | Returns notes created between December 3, 2026<br />and before January 1, 2027
+`type:note`                 | Returns all notes
+`type:todo`                 | Returns all todos
 
 Source: [Using Joplin - Searching](https://joplinapp.org/help/apps/search/)
 
