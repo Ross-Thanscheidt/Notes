@@ -42,6 +42,38 @@ This is how you can change the color to the purple (`#744da9`) matching the Drac
   (go to **File → Quit** or `Ctrl`+`Q` in Windows)
 </details>
 
+## Searching
+
+Example | Description
+:--- | :---
+`cat` | Returns notes containing exact word (not substring like `cataclysmic` or `prevaricate`)
+`dog cat` | Returns notes containing both `dog` and `cat` in any order
+`"shopping list"` | Returns notes with these **exact terms** (not "going shopping with my list")
+`swim*` | Returns notes with `swim`, `swimming`, `swimsuite` (wildcard can only be at the end)
+`/"- [ ]"` | Returns notes that contain unchecked boxes (use basic search instead of Full Text Search to not ignore non-alphabetical characters)
+`-spam` | Returns notes without the word `spam`
+`office -trash` | Returns notes with the word `office` but without the word `trash`
+`any:1 cat dog` | Returns notes that have the word `cat` or `dog`
+`any:0 cat dog` | Returns notes with both the words `cat` and `dog`
+`title:"hello world"` | Returns notes whose title contains `hello` and `world`
+`title:hello -body:world` | Returns notes whose title contains `hello` and body does not contain `world`
+`tag:office` | Searches for notes having tag `office`
+`tag:office tag:important` | Searches for notes having both `office` and `important` tags
+`tag:office -tag:spam` | Searches for notes having the `office` tag but not the `spam` tag
+`any:1 tag:office tag:spam` | Searches for notes having the `office` tag or the `spam` tag
+`tag:be*ful` | Searches with wildcards
+`tag:*` | Returns all notes with tags
+`-tag:*` | Returns all notes that do not have tags
+`notebook:books` | Limits the search scope within `books` and all its subnotebooks
+`notebook:wheel*time` | Does a wildcard search
+`created:20261203` | Returns notes created on or after December 3, 2026
+`updated:20261203` | Returns notes updated before December 3, 2026
+`created:20261203 -created:20270101` | Returns notes created between December 3, 2026 and before January 1, 2027
+`type:note` | Returns all notes
+`type:todo` | Returns all todos
+
+Source: [Using Joplin - Searching](https://joplinapp.org/help/apps/search/)
+
 ## Joplin Plugins
 
 ### [Extra Markdown editor settings](https://joplinapp.org/plugins/plugin/io.github.personalizedrefrigerator.codemirror6-settings/)
