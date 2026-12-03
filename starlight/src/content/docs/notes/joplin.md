@@ -28,7 +28,7 @@ This is how you can change the color to the purple (`#744da9`) matching the Drac
 
 /* Vim Insert Mode Thin Line Cursor (CodeMirror 6 - Modern Joplin) */
 .cm-cursor {
-    border-left-color: #744da9 !important;
+    border-left-color: #ffffff !important;
 }
 
 /* Fallback for older Joplin versions (CodeMirror 5) */
