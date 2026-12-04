@@ -42,6 +42,38 @@ This is how you can change the color to the purple (`#744da9`) matching the Drac
   (go to **File → Quit** or `Ctrl`+`Q` in Windows)
 </details>
 
+## Keyboard Shortcuts ⌨
+
+Go to **Tools → Options → Keyboard Shortcuts** to view list of Commands.  
+Some of the default Keyboard Shortcuts don't work if you are in the **Vim** Keyboard Mode.  
+Go to **Tools → Options → Editor → Show Advanced Settings** for the Keyboard Mode setting.
+
+| Keyboard Shortcut  | Description |
+| :---               | :---|
+| `F1`               | Website and documentation |
+| `Ctrl`+`,`         | Options |
+| `Ctrl`+`N`         | New note |
+| `Ctrl`+`T`         | New to-do |
+| `Ctrl`+`Shift`+`F` | Search in current note (normally `Ctrl`+`F`) |
+| `F6`               | Search in all notes |
+| `Alt`+`Shift`+`P`  | Goto Anything (normally `Ctrl`+`P`) |
+| `Ctrl`+`Shift`+`S` | Focus: Sidebar |
+| `Ctrl`+`Shift`+`L` | Focus: Note list |
+| `Ctrl`+`Shift`+`B` | Focus: Note body |
+| `Ctrl`+`Shift`+`N` | Focus: Note title |
+| `Ctrl`+`Shift`+`O` | Focus: Toolbar |
+| `Ctrl`+`M`         | Toggle editor tab key navigation |
+| `Ctrl`+`Shift`+`M` | Toggle menu bar |
+| `F10`              | Toggle sidebar |
+| `F11`              | Toggle note list |
+| `Ctrl`+`Alt`+`E`   | Toggle editors |
+| `Ctrl`+`L`         | Toggle editor layout (view Markdown rendered) |
+| `Ctrl`+`Shift`+`E` | Toggle external editing (normally `Ctrl`+`E`) |
+| `Ctrl`+`Shift`+`T` | Insert time |
+| `Ctrl`+`S`         | Synchronize |
+
+Source: [Shortcuts Overview](https://discourse.joplinapp.org/t/shortcuts-overview/3713)
+
 ## Searching
 
 Example                     | Description
@@ -144,38 +176,6 @@ Adds some markdown editor options to Joplin's settings, such as line numbers and
 - Check **Show line numbers**
 - Check **Relative line numbers**
 </details>
-
-## Keyboard Shortcuts ⌨
-
-Go to **Tools → Options → Keyboard Shortcuts** to view or change each Command and its Keyboard Shortcut.
-Some of the default Keyboard Shortcuts don't work if you are in the **Vim** Keyboard Mode.
-Go to **Tools → Options → Editor → Show Advanced Settings** to view or change your Keyboard Mode.
-
-| Keyboard Shortcut  | Description |
-| :---               | :---|
-| `F1`               | Website and documentation |
-| `Ctrl`+`,`         | Options |
-| `Ctrl`+`N`         | New note |
-| `Ctrl`+`T`         | New to-do |
-| `Ctrl`+`Shift`+`F` | Search in current note (normally `Ctrl`+`F`) |
-| `F6`               | Search in all notes |
-| `Alt`+`Shift`+`P`  | Goto Anything (normally `Ctrl`+`P`) |
-| `Ctrl`+`Shift`+`M` | Toggle menu bar |
-| `F10`              | Toggle sidebar |
-| `F11`              | Toggle note list |
-| `Ctrl`+`Alt`+`E`   | Toggle editors |
-| `Ctrl`+`L`         | Toggle editor layout (view Markdown rendered) |
-| `Ctrl`+`Shift`+`E` | Toggle external editing (normally `Ctrl`+`E`) |
-| `Ctrl`+`Shift`+`T` | Insert time |
-| `Ctrl`+`Shift`+`S` | Focus: Sidebar |
-| `Ctrl`+`Shift`+`L` | Focus: Note list |
-| `Ctrl`+`Shift`+`B` | Focus: Note body |
-| `Ctrl`+`Shift`+`N` | Focus: Note title |
-| `Ctrl`+`Shift`+`O` | Focus: Toolbar |
-| `Ctrl`+`M`         | Toggle editor tab key navigation |
-| `Ctrl`+`S`         | Synchronize |
-
-Source: [Shortcuts Overview](https://discourse.joplinapp.org/t/shortcuts-overview/3713)
 
 ## Joplin Resources
 
