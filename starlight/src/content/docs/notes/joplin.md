@@ -44,14 +44,14 @@ This is how you can change the color to the purple (`#744da9`) matching the Drac
 
 ## Keyboard Shortcuts ⌨
 
-Go to **Tools → Options → Keyboard Shortcuts** to view list of Commands.  
+Go to **Tools → Options → Keyboard Shortcuts** to view list of Commands and Keyboard Shortcuts.  
 Some of the default Keyboard Shortcuts don't work if you are in the **Vim** Keyboard Mode.  
 Go to **Tools → Options → Editor → Show Advanced Settings** for the Keyboard Mode setting.
 
 | Keyboard Shortcut  | Description |
 | :---               | :---|
-| `F1`               | Website and documentation |
-| `Ctrl`+`,`         | Options |
+| `F1`               | Go to Website and documentation |
+| `Ctrl`+`,`         | Tools → Options |
 | `Ctrl`+`N`         | New note |
 | `Ctrl`+`T`         | New to-do |
 | `Ctrl`+`Shift`+`F` | Search in current note (normally `Ctrl`+`F`) |
