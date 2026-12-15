@@ -1,0 +1,27 @@
+---
+title: Swift Notes
+tableOfContents:
+  maxHeadingLevel: 4
+---
+
+## Docker Container
+
+- Get the image:
+
+    ```powershell frame="none"
+    docker pull swift
+    ```
+
+- Create a Swift file (something like `Playground.swift`)
+
+- To compile and run the program, save your changes to the `*.swift` file and run it in the container:
+
+    ```powershell frame="none"
+    docker run --rm -v "${PWD}:/src" -w /src swift swift Playground.swift
+    ```
+
+## Resources
+
+- [Swift Programming Language](https://www.swift.org/)
+- [Coddy - Swift Playground](https://coddy.tech/playground/swift)
+- [Coddy - SwiftUI Playground](https://coddy.tech/playground/swiftui)
