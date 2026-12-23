@@ -414,7 +414,7 @@ import { Icon } from '@astrojs/starlight/components';
     git push
     ```
 
-  - List any residual files that my still contain `AspnetCore` (like in the `obj` folder):
+  - List any residual files that still contain `AspnetCore` (like in the `obj` folder):
 
     ```powershell frame="none"
     dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path
