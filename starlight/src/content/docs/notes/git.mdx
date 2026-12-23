@@ -371,15 +371,16 @@ import { Icon } from '@astrojs/starlight/components';
 
 - Renaming files and directories can be challenging in a repository, especially if you want to rename it to the same name but with different casing in Windows.
 
-  Here is an example of renaming a .NET project named `TestSuite.AspnetCore.Mvc` to `TestSuite.AspNetCore.Mvc`:
+  Here's an example of renaming a .NET project from `TestSuite.AspnetCore.Mvc` to `TestSuite.AspNetCore.Mvc`:
 
-  - List all files and directories that need to be renamed
+  - List all files and directories that need to be renamed:
 
     ```powershell frame="none"
     (dir -Recurse).FullName | sls '\\obj\\' -NotMatch | sls '\\bin\\' -NotMatch | sls '\\wwwroot\\' -NotMatch | sls 'AspnetCore' -CaseSensitive
     ```
 
-  - Rename each file and directory using `git mv`, renaming it to a temporary name and then renaming back to the correct name:
+  - Rename each file and directory using `git mv`, renaming it to a temporary name  
+    and then renaming back to the correct name:
 
     ```powershell frame="none"
     git mv TestSuite.AspnetCore.Mvc tempdir
@@ -392,7 +393,7 @@ import { Icon } from '@astrojs/starlight/components';
     cd ..
     ```
 
-  - List files that need editing:
+  - List the files that contain `AspnetCore` and need to be updated:
 
     ```powershell frame="none"
     dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path | sls '\\obj\\' -NotMatch | sls '\\bin\\' -NotMatch | sls '\\wwwroot\\' -NotMatch
@@ -404,7 +405,8 @@ import { Icon } from '@astrojs/starlight/components';
     vim (dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path | sls '\\obj\\' -NotMatch | sls '\\bin\\' -NotMatch | sls '\\wwwroot\\' -NotMatch)
     ```
 
-  - Once you have renamed all files and directories and updated content, commit and push your changes to the remote repository:
+  - Once you have renamed all files and directories and updated content,  
+    commit and push your changes to the remote repository:
 
     ```powershell frame="none"
     git add -A
@@ -412,7 +414,7 @@ import { Icon } from '@astrojs/starlight/components';
     git push
     ```
 
-  - Consider deleting the local repository directory and re-clone your repository to clean up any residual files (like in the `obj` folder)
+  - Consider deleting the local repository directory and re-clone your repository to clean up any residual files that may still contain `AspnetCore` (like in the `obj` folder)
 
 ## Stash
 
