@@ -376,7 +376,7 @@ import { Icon } from '@astrojs/starlight/components';
   - List all files and directories that need to be renamed:
 
     ```powershell frame="none"
-    (dir -Recurse).FullName | sls '\\obj\\' -NotMatch | sls '\\bin\\' -NotMatch | sls '\\wwwroot\\' -NotMatch | sls 'AspnetCore' -CaseSensitive
+    (dir -Recurse).FullName | sls '\\obj\\', '\\bin\\', '\\wwwroot\\' -NotMatch | sls 'AspnetCore' -CaseSensitive
     ```
 
   - Rename each file and directory using `git mv`, renaming it to a temporary name  
@@ -396,13 +396,13 @@ import { Icon } from '@astrojs/starlight/components';
   - List the files that contain `AspnetCore` and need to be updated:
 
     ```powershell frame="none"
-    dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path | sls '\\obj\\' -NotMatch | sls '\\bin\\' -NotMatch | sls '\\wwwroot\\' -NotMatch
+    dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path | sls '\\obj\\', '\\bin\\', '\\wwwroot\\' -NotMatch
     ```
 
   - Edit each file to change all instances of `AspnetCore` to `AspNetCore`:
 
     ```powershell frame="none"
-    vim (dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path | sls '\\obj\\' -NotMatch | sls '\\bin\\' -NotMatch | sls '\\wwwroot\\' -NotMatch)
+    vim (dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path | sls '\\obj\\', '\\bin\\', '\\wwwroot\\' -NotMatch)
     ```
 
   - Once you have renamed all files and directories and updated content,  
