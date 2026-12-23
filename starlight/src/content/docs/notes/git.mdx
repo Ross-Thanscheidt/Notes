@@ -371,7 +371,7 @@ import { Icon } from '@astrojs/starlight/components';
 
 - Renaming files and directories can be challenging in a repository, especially if you want to rename it to the same name but with different casing in Windows.
 
-  Example: Renaming a .NET project from `TestSuite.AspnetCore.Mvc` to `TestSuite.AspNetCore.Mvc`:
+  Renaming a .NET project from `TestSuite.AspnetCore.Mvc` to `TestSuite.AspNetCore.Mvc`:
 
   - List all files and directories that need to be renamed:
 
@@ -380,7 +380,7 @@ import { Icon } from '@astrojs/starlight/components';
     ```
 
   - Rename each file and directory using `git mv`, renaming it to a temporary name  
-    and then renaming back to the correct name:
+    and then renaming it back to the correct name with the correct casing:
 
     ```powershell frame="none"
     git mv TestSuite.AspnetCore.Mvc tempdir
@@ -414,7 +414,13 @@ import { Icon } from '@astrojs/starlight/components';
     git push
     ```
 
-  - Consider deleting the local repository directory and re-clone your repository to clean up any residual files that may still contain `AspnetCore` (like in the `obj` folder)
+  - List any residual files that my still contain `AspnetCore` (like in the `obj` folder):
+
+    ```powershell frame="none"
+    dir -Recurse | sls 'AspnetCore' -CaseSensitive -List | Select-Object -ExpandProperty Path
+    ```
+
+    Consider deleting the local repository directory and re-clone your repository to clean up any residual files.
 
 ## Stash
 
